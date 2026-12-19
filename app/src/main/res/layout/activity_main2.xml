@@ -1,0 +1,98 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C1745"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Menu en haut -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/menuButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:text="☰"
+                android:textSize="24sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#343068"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SmartCalc"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:layout_marginStart="20dp"/>
+        </LinearLayout>
+
+        <!-- Welcome -->
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome, smartcalc!"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:layout_marginTop="55dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose your calculator mode"
+            android:textColor="#C9BEE6"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="35dp"/>
+
+        <!-- Standard -->
+        <Button
+            android:id="@+id/standardButton"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="Standard Calculator"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#343068"/>
+
+        <!-- Scientifique -->
+        <Button
+            android:id="@+id/scientificButton"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="Scientific Calculator"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#343068"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Device -->
+        <Button
+            android:id="@+id/deviceButton"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="Device - Coming soon"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#343068"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
